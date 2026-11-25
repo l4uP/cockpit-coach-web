@@ -396,6 +396,15 @@ button {
         background: var(--soft);
     }
 
+/* ADR-131: picture answers of test 4 – the aircraft above its words */
+.answer.pictured {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    color: var(--fg);
+}
+
 .verdict {
     font-size: 1.3rem;
     font-weight: 600;
